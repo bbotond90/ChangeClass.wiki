@@ -107,8 +107,16 @@ To keep things simple, we will use only one div to demonstrate how you can use C
 In this bit of HTML you see a `div` element that by default uses the class white. Also you can see many of `change-class-*` attributes. The * is a placeholder for the names that you declared before on the buttons in the `change-class-to="*"` attribute.
 You can have many of these attributes in the targeted elements. More is more creative :+1: 
 
-Be careful, these names are case sensitive so if you declared `change-class-to="GreenDesign"` you have to use `change-class-GreenDesign`. If you would use `change-class-greendesign` it would not work !
+Be careful, these names are case sensitive so if you declared `change-class-to="GreenDesign"` you have to use `change-class-GreenDesign`. If you would use `change-class-greendesign` it would not work!
 
 Also you can see that these attributes containing CSS classes. For example `change-class-RedDesign="red"` contains the `.red` class. But it could also contain Bootstrap classes too like `change-class-RedDesign="col-sm-5 col-sm-offset-2 col-md-6 col-md-offset-0 red"` if you would like. Do not be afraid to use your imagination.
+
+## What is next?
+
+You just have to save it, open it up in a browser if you did not so far, click on buttons and enjoy the picture you created! It is dynamic!
+
+## Make it empty pattern
+
+In the `div` element above you can spot a `change-class-EmptyClass="empty"` attribute. If you want to clear an HTML element you do not have to create a class that contains nothing. If your only goal is to make the `css=""`, you can use `change-class-EmptyClass=""` or you can also use `change-class-EmptyClass` without passing anything to this attribute. Because ChangeClass only copy-pasting the `change-class-*` attributes values to the  `css=" "` attribute, if you leave these values empty, it will remove everything from the `css` attribute and injecting nothing.
 
 
