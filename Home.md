@@ -27,6 +27,6 @@ If you hit the barrier of the capabilities of this library, you can give suggest
 
 ## Your solutions
 
-If you have created anything you are proud of with ChangeClass, just let me know and I will share your URL in this page.
+If you have created anything you are proud of using ChangeClass, just let me know and I will share your URL in this page.
 
 Thanks in advance and have fun!
