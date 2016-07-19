@@ -94,7 +94,7 @@ To continue, let's add some more buttons to listen to. If you were creating your
 
 ## Change Class on elements. Be creative !
 
-To keep things simple, we will use only one div to demonstrate how you can use ChangeClass. Do not be afraid to use more than one element with the same `change-class-*` attributes on it, once you placed them on elements, all will listen to your buttons.
+To keep things simple, we will use only one `div` to demonstrate how you can use ChangeClass. Do not be afraid to use more than one element with the same `change-class-*` attributes on it, once you placed them on elements, all will listen to your buttons.
 
     <div class="white"
          change-class-GreenDesign="green"
@@ -117,6 +117,6 @@ You just have to save it, open it up in a browser if you did not so far, click o
 
 ## Make it empty pattern
 
-In the `div` element above you can spot a `change-class-EmptyClass="empty"` attribute. If you want to clear an HTML element you do not have to create a class that contains nothing. If your only goal is to make the `css=""`, you can use `change-class-EmptyClass=""` or you can also use `change-class-EmptyClass` without passing anything to this attribute. Because ChangeClass only copy-pasting the `change-class-*` attributes values to the  `css=" "` attribute, if you leave these values empty, it will remove everything from the `css` attribute and injecting nothing.
+In the `div` element above you can spot a `change-class-EmptyClass="empty"` attribute. If you want to clear an HTML element you do not have to create a class that contains nothing. If your only goal is to make the `css=""`, you can use `change-class-EmptyClass=""` or you can also use `change-class-EmptyClass` without passing anything to this attribute. Because ChangeClass is only copy-pasting the `change-class-*` attributes values to the  `css=" "` attribute, if you leave these values empty, it will remove everything from the `css` attribute and inject nothing.
 
 
