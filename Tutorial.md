@@ -12,5 +12,37 @@ At first step you have to download the main.js or main.min.js from the build fol
 
 ## Include some style
 
-To be able to demonstrate 
+To be able to demonstrate the capabilities of ChangeClass we have to have some CSS style to play with.
+Do not worry I will use really simple ones.
 
+Also, for the sake of simplicity I will use a tiny bit of [Bootstrap](http://getbootstrap.com/) classes to make our buttons looking good. If you do not want bootstrap you do not have to use it, but playing with its class can make things more fun. Include this code in your HTML's `<head>...</head>` section.
+
+    <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+    <style>
+        #example-div{
+            border: 3px dotted;
+            width: 300px;
+            height: auto;
+
+            margin: 10px;
+        }
+
+        .green{
+            background-color: greenyellow;
+        }
+
+        .red{
+            background-color: orangered;
+        }
+
+        .white{
+            background-color: antiquewhite;
+        }
+
+        .empty{
+            /*this is an empty class*/
+        }
+
+    </style>
+
+Now we are ready to do some actual hob.
