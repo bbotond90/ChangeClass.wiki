@@ -45,4 +45,53 @@ Also, for the sake of simplicity I will use a tiny bit of [Bootstrap](http://get
 
     </style>
 
+We only focus on the classes ( .green , .red, .white, .empty ) as the ChangeClass name suggests.
+
 Now we are ready to do some actual hob.
+
+## Triggers
+
+Do not worry, these are only elements that you can click on. Can be almost any HTML element, but we are going to use buttons for this demo.
+
+### Our first button
+
+Let's take a look at the next bit of HTML
+
+    <button type="button" class="btn btn-success"
+            change-class-to="GreenDesign">
+        Go green
+    </button>
+
+You can see a `<button>` with the `type="button"`. It could be a simple `<div></div>` element too without any type. But it is more elegant. Also you see `class="btn btn-success"`. These are Bootstrap classes to make our buttons looking good. Nothing fancy, so far it is simple html.
+
+The interesting part is the `change-class-to` attribute that we use to decorate this button. This is the entry point of the application. This is the place where ChangeClass starts to work. You can give a value ( `change-class-to="GreenDesign"` ) for this attribute to reference all HTML elements who will change its classes when you click on this button. You can give any name you would like.
+
+To be able to see how it is working we should include more than one of these. It is a good idea to have at least two of these: the default view and one to change to. In this way you can change between these designs. Of course you can have only one, but in that case you will change your original style on a click and you won't be able to go back never again.
+
+To continue, let's add some more buttons to listen to. If you were creating your buttons to cover all of the styles we defined earlier,  you should have something like this:
+
+    <button type="button" class="btn btn-success"
+            change-class-to="GreenDesign">
+        Go green
+    </button>
+
+    <button type="button" class="btn btn-danger"
+            change-class-to="RedDesign">
+        Go Red
+    </button>
+
+    <button type="button" class="btn btn-secondary"
+            change-class-to="DefaultWhite">
+        Go Default white
+    </button>
+
+    <button type="button" class="btn btn-link"
+            change-class-to="EmptyClass">
+        Go Empty Class
+    </button>
+
+## Transform elements
+
+
+
+
