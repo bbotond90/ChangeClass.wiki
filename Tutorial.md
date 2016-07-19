@@ -96,7 +96,7 @@ To continue, let's add some more buttons to listen to. If you were creating your
 
 To keep things simple, we will use only one div to demonstrate how you can use ChangeClass.
 
-   <div class="white"
+    <div class="white"
          change-class-GreenDesign="green"
          change-class-RedDesign="red"
          change-class-DefaultWhite="white"
