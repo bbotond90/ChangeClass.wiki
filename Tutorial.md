@@ -66,6 +66,8 @@ You can see a `<button>` with the `type="button"`. It could be a simple `<div></
 
 The interesting part is the `change-class-to` attribute that we use to decorate this button. This is the entry point of the application. This is the place where ChangeClass starts to work. You can give a value ( `change-class-to="GreenDesign"` ) for this attribute to reference all HTML elements who will change its classes when you click on this button. You can give any name you would like.
 
+### Have more than one
+
 To be able to see how it is working we should include more than one of these. It is a good idea to have at least two of these: the default view and one to change to. In this way you can change between these designs. Of course you can have only one, but in that case you will change your original style on a click and you won't be able to go back never again.
 
 To continue, let's add some more buttons to listen to. If you were creating your buttons to cover all of the styles we defined earlier,  you should have something like this:
@@ -90,8 +92,23 @@ To continue, let's add some more buttons to listen to. If you were creating your
         Go Empty Class
     </button>
 
-## Transform elements
+## Change Class on elements. Be creative !
 
+To keep things simple, we will use only one div to demonstrate how you can use ChangeClass.
 
+   <div class="white"
+         change-class-GreenDesign="green"
+         change-class-RedDesign="red"
+         change-class-DefaultWhite="white"
+         change-class-EmptyClass="empty">
+        Example div
+    </div>
+
+In this bit of HTML you see a `div` element that by default uses the class white. Also you can see many of `change-class-*` attributes. The * is a placeholder for the names that you declared before on the buttons in the `change-class-to="*"` attribute.
+You can have many of these attributes in the targeted elements. More is more creative :+1: 
+
+Be careful, these names are case sensitive so if you declared `change-class-to="GreenDesign"` you have to use `change-class-GreenDesign`. If you would use `change-class-greendesign` it would not work !
+
+Also you can see that these attributes containing CSS classes. For example `change-class-RedDesign="red"` contains the `.red` class. But it could also contain Bootstrap classes too like `change-class-RedDesign="col-sm-5 col-sm-offset-2 col-md-6 col-md-offset-0 red"` if you would like. Do not be afraid to use your imagination.
 
 
