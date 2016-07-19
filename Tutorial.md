@@ -68,7 +68,7 @@ The interesting part is the `change-class-to` attribute that we use to decorate 
 
 ### Have more than one
 
-To be able to see how it is working we should include more than one of these. It is a good idea to have at least two of these: the default view and one to change to. In this way you can change between these designs. Of course you can have only one, but in that case you will change your original style on a click and you won't be able to go back never again.
+To be able to see how it is working we should include more than one of these. It is a good idea to have at least two of these: the default view and one to change to. In this way you can change between these designs. Of course you can have only one, but in that case you will change your original style on a click and you won't be able to go back ever again.
 
 To continue, let's add some more buttons to listen to. If you were creating your buttons to cover all of the styles we defined earlier,  you should have something like this:
 
