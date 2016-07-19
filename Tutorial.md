@@ -47,7 +47,7 @@ Also, for the sake of simplicity I will use a tiny bit of [Bootstrap](http://get
 
 We only focus on the classes ( .green , .red, .white, .empty ) as the ChangeClass name suggests.
 
-Now we are ready to do some actual hob.
+Now we are ready to do some actual job.
 
 ## Triggers
 
