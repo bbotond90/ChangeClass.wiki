@@ -94,7 +94,7 @@ To continue, let's add some more buttons to listen to. If you were creating your
 
 ## Change Class on elements. Be creative !
 
-To keep things simple, we will use only one div to demonstrate how you can use ChangeClass.
+To keep things simple, we will use only one div to demonstrate how you can use ChangeClass. Do not be afraid to use more than one element with the same `change-class-*` attributes on it, once you placed them on elements, all will listen to your buttons.
 
     <div class="white"
          change-class-GreenDesign="green"
