@@ -1,7 +1,5 @@
 # Welcome to the ChangeClass wiki!
 
-Check out the [home of ChangeClass](http://www.gleamexplorer.com/ChangeClass)
-
 ## Introduction
 
 ChangeClass is for CSS designers who want to change designs (or a part of it) on Websites without writing JavaScript. 
