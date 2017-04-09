@@ -13,7 +13,7 @@ If you ever had to deal with these types of tasks, now you can solve these witho
 It was never that simple like that before.
 
 ## Tutorial
-[Learn to use it here.](http://www.gleamexplorer.com/ChangeClass/Tutorial)
+[Learn to use it here.](https://github.com/bbotond90/ChangeClass/wiki/Tutorial)
 
 Also you can find an example html in 
 
